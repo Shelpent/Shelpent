@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @Shelpent
-- 👀 I’m interested in programming
+Computer Science Student at Samara University | C, C#
 
 
 
